@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Gestão de Gado Vazantes Mineiras",
+  "description": "Um aplicativo móvel completo para o gerenciamento de gado de corte e leite, permitindo o controle de animais, estado reprodutivo, nascimentos, piquetes e geração de relatórios.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
